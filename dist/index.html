@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matcha Drinks</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+        header {
+            background-color: #4caf50;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+        header nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            background-image: url('https://via.placeholder.com/1600x800'); /* Replace with actual image */
+            background-size: cover;
+            text-align: center;
+            padding: 100px 20px;
+            color: white;
+        }
+        .hero h2 {
+            font-size: 3rem;
+        }
+        .hero p {
+            font-size: 1.5rem;
+        }
+        .flavors, .features, .reviews, .cart, .steps {
+            padding: 60px 20px;
+            text-align: center;
+        }
+        .flavors h2, .features h2, .reviews h2, .steps h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+        .flavor-card {
+            display: inline-block;
+            width: 200px;
+            margin: 20px;
+            padding: 15px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+        .flavor-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .flavor-card h3 {
+            font-size: 1.5rem;
+            margin: 15px 0;
+        }
+        .flavor-card p {
+            font-size: 1.1rem;
+        }
+        .flavor-card button {
+            padding: 10px 20px;
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+        .features li {
+            font-size: 1.2rem;
+            margin: 15px 0;
+        }
+        .steps {
+            background-color: #f0f8ff;
+        }
+        .steps .step {
+            display: inline-block;
+            width: 220px;
+            padding: 20px;
+            margin: 10px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .cart {
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            padding: 20px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        .cart h3 {
+            font-size: 1.8rem;
+        }
+        .cart-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+        .cart-total {
+            font-size: 1.5rem;
+            margin-top: 20px;
+            text-align: right;
+        }
+        .reviews .review-card {
+            display: inline-block;
+            width: 250px;
+            padding: 15px;
+            margin: 10px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .reviews .review-card h4 {
+            font-size: 1.2rem;
+        }
+        footer {
+            background-color: #4caf50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Matcha Drinks</h1>
+    <nav>
+        <a href="#flavors">Flavors</a>
+        <a href="#features">Features</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#cart">Cart</a>
+        <a href="#steps">Process</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Discover the Perfect Matcha Drink</h2>
+    <p>Five irresistible flavors, endless enjoyment. Only ₱100 - ₱200 per drink!</p>
+    <button onclick="window.location.href='#flavors'">Explore Our Flavors</button>
+</section>
+
+<section id="flavors" class="flavors">
+    <h2>Our Matcha Flavors</h2>
+    <div class="flavor-card">
+        <img src="https://www.shutterstock.com/image-photo/japanese-matcha-green-tea-ice-260nw-2159589903.jpg" alt="Matcha Latte">
+        <h3>Matcha Latte</h3>
+        <p>₱150 - Smooth, creamy, and full of matcha goodness.</p>
+        <button>Add to Cart</button>
+    </div>
+    <div class="flavor-card">
+        <img src="https://www.shutterstock.com/image-photo/japanese-matcha-green-tea-ice-260nw-2159589903.jpg" alt="Matcha Strawberry">
+        <h3>Matcha Strawberry</h3>
+        <p>₱180 - A fruity twist to the classic matcha.</p>
+        <button>Add to Cart</button>
+    </div>
+    <div class="flavor-card">
+        <img src="https://sarahsvegankitchen.com/wp-content/uploads/2025/04/Strawberry-Matcha-1.jpg" alt="Matcha Honey Lemon">
+        <h3>Matcha Honey Lemon</h3>
+        <p>₱170 - Sweet honey with a citrusy kick.</p>
+        <button>Add to Cart</button>
+    </div>
+    <div class="flavor-card">
+        <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.shutterstock.com%2Fimage-photo%2Ficed-matcha-lemon-soda-plastic-glass-2245964957&psig=AOvVaw2jmP_NwK67TyZ67I8hykuH&ust=1760954610296000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCOj1xqOBsJADFQAAAAAdAAAAABAE" alt="Matcha Espresso">
+        <h3>Matcha Espresso</h3>
+        <p>₱200 - Bold espresso meets rich matcha.</p>
+        <button>Add to Cart</button>
+    </div>
+    <div class="flavor-card">
+        <img src="https://cookingwithjanica.com/wp-content/uploads/2017/05/starbucks_matcha_espresso_fusion_recipe_1.jpg" alt="Matcha Whip">
+        <h3>Matcha Whip</h3>
+        <p>₱160 - Creamy, frothy, and refreshing.</p>
+        <button>Add to Cart</button>
+    </div>
+</section>
+
+<section id="features" class="features">
+    <h2>Why Choose Our Matcha Drinks?</h2>
+    <ul>
+        <li>Fresh Ingredients: Finest matcha and natural ingredients.</li>
+        <li>Sustainably Sourced: Eco-friendly matcha farms.</li>
+        <li>Customizable: Hot or iced, your choice of flavors.</li>
+        <li>Affordable: Premium drinks at ₱100 to ₱200 each.</li>
+    </ul>
+</section>
+
+<section id="steps" class="steps">
+    <h2>Our Product Development Journey</h2>
+    <div class="step">
+        <h3>Step 1: Idea Generation</h3>
+        <p>Brainstorming new flavor ideas.</p>
+    </div>
+    <div class="step">
+        <h3>Step 2: Idea Screening</h3>
+        <p>Screening the best ideas for testing.</p>
+    </div>
+    <div class="step">
+        <h3>Step 3: Concept Development</h3>
+        <p>Testing flavor profiles and recipes.</p>
+    </div>
+    <div class="step">
+        <h3>Step 4: Business Analysis</h3>
+        <p>Researching market potential and pricing.</p>
+    </div>
+    <div class="step">
+        <h3>Step 5: Product Development</h3>
+        <p>Finalizing recipes and product design.</p>
+    </div>
+    <div class="step">
+        <h3>Step 6: Market Testing</h3>
+        <p>Sampling and collecting customer feedback.</p>
+    </div>
+    <div class="step">
+        <h3>Step 7: Commercialization</h3>
+        <p>Official launch to the public!</p>
+    </div>
+</section>
+
+<section id="reviews" class="reviews">
+    <h2>What Our Customers Say</h2>
+    <div class="review-card">
+        <h4>Love
+    
+  </body>
+  
+</html>
